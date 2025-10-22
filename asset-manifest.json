@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/birthday-wishlist/static/css/main.72e45327.css",
+    "main.js": "/birthday-wishlist/static/js/main.e884f27b.js",
+    "index.html": "/birthday-wishlist/index.html",
+    "main.72e45327.css.map": "/birthday-wishlist/static/css/main.72e45327.css.map",
+    "main.e884f27b.js.map": "/birthday-wishlist/static/js/main.e884f27b.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.72e45327.css",
+    "static/js/main.e884f27b.js"
+  ]
+}
